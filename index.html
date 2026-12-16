@@ -17,27 +17,50 @@
 <link rel="stylesheet" href="codex.css">
 </head><body>
 <div class="halftone"></div>
-<header class="hero">
+<header class="hero" id="top">
   <img src="glyphs/mark-light.png" alt="Christopher Hager logomark" class="logo" width="54" height="56">
   <p class="eyebrow">SAGE · Command Reference · as of December 16, 2026</p>
   <h1>The SAGE <em>Codex</em></h1>
   <p class="lede">Every command we have built together, what it does, how often you actually reach for it, and what each run costs. Measured from the last 31 days of real use, not remembered.</p>
   <p class="updated"><b>Last updated December 16, 2026.</b> Previous update October 8, 2026. Refreshed every Friday at the weekly review. New badges stay on for 21 days.</p>
   <div class="stats">
-    <div><b>495</b><span>command runs</span></div>
+    <div><b>492</b><span>command runs</span></div>
     <div><b>15</b><span>commands built together</span></div>
     <div><b>54</b><span>commands in the vault</span></div>
     <div><b>4.2M</b><span>tokens of SAGE working</span></div>
-    <div><b>16.0</b><span>runs a day, on average</span></div>
+    <div><b>15.9</b><span>runs a day, on average</span></div>
   </div>
 </header>
+<nav class="jump" aria-label="Jump to a section"><div class="jin"><a class="jt" href="#top">Codex</a><a href="#which">Which command</a><a href="#built">Built together</a><a href="#new">New since Oct 8</a><a href="#map">Efficiency map</a><a href="#rhythm">Daily rhythm</a><a href="#underused">Underused</a><a href="#when">When they fire</a></div></nav>
 
 <main>
-<section>
+<section id="which">
+  <div class="sh"><img src="glyphs/sun-light.png" alt="" width="20" height="20"><p class="kicker">Start here</p><h2>Which command, when</h2></div>
+  <p class="intro">The moment in your words, the command built for it, and how often you reached for it this month. Tap a row to jump to that command.</p>
+  <div class="finder">
+  <a class="fr" href="#cmd-va"><span class="fw">A client session just ended</span><code>/va</code><span class="fd">Wrap it: notes, dossier, recording, the follow-up, the next brief.</span><span class="fn ">13&times; this month</span></a>
+  <a class="fr" href="#cmd-process-call"><span class="fw">A call was recorded and I want what was decided</span><code>/process-call</code><span class="fd">Decisions, who owes what, follow-ups, routed on your OK.</span><span class="fn ">8&times; this month</span></a>
+  <a class="fr" href="#cmd-four-by-four"><span class="fw">A run of group calls (the Entheos portals)</span><code>/four-by-four</code><span class="fd">Fours you can teach from, with the sky for each call.</span><span class="fn ">2&times; this month</span></a>
+  <a class="fr" href="#cmd-harvest"><span class="fw">There were great lines in that session</span><code>/harvest</code><span class="fd">The keepable moments, timestamped, ready for a clip.</span><span class="fn ">11&times; this month</span></a>
+  <a class="fr" href="#cmd-dream-temple"><span class="fw">I had a dream</span><code>/dream-temple</code><span class="fd">Read through the Dream Temple lens, numbered and filed.</span><span class="fn ">7&times; this month</span></a>
+  <a class="fr" href="#cmd-compass-review"><span class="fw">Should I buy this?</span><code>/compass-review</code><span class="fd">Researched live, scored against your values, three paths.</span><span class="fn ">2&times; this month</span></a>
+  <a class="fr" href="#cmd-lightning"><span class="fw">Someone said &quot;keep me in mind&quot;</span><code>/lightning</code><span class="fd">One row on the lightning list, before the moment passes.</span><span class="fn zero">not yet this month</span></a>
+  <a class="fr" href="#cmd-nurture"><span class="fw">What does this person need from me next?</span><code>/nurture</code><span class="fd">Reads the whole thread and names one next step.</span><span class="fn zero">not yet this month</span></a>
+  <a class="fr" href="#cmd-oracle"><span class="fw">When did we decide that? Where was that chat?</span><code>/oracle</code><span class="fd">One cited answer across memory, logs and past chats.</span><span class="fn zero">not yet this month</span></a>
+  <a class="fr" href="#cmd-watcher"><span class="fw">What came in by email, and what needs me?</span><code>/watcher</code><span class="fd">Today's sort across your box and Sage's.</span><span class="fn ">50&times; this month</span></a>
+  <a class="fr" href="#cmd-blueprint"><span class="fw">Which Blueprints are behind?</span><code>/blueprint</code><span class="fd">Every Soul Family Blueprint, current or not.</span><span class="fn ">1&times; this month</span></a>
+  <a class="fr" href="#cmd-council"><span class="fw">A hard decision, and I want more than one view</span><code>/council</code><span class="fd">Independent advisors, blind-ranked, then one recommendation.</span><span class="fn zero">not yet this month</span></a>
+  <a class="fr" href="#cmd-regulate"><span class="fw">I feel activated or scattered</span><code>/regulate</code><span class="fd">Grounding from your own toolkit, before any insight.</span><span class="fn zero">not yet this month</span></a>
+  <a class="fr" href="#cmd-astrocartography"><span class="fw">Where should we go, or live?</span><code>/astrocartography</code><span class="fd">The planetary lines through each place, against a chart.</span><span class="fn zero">not yet this month</span></a>
+  <a class="fr" href="#cmd-cmo"><span class="fw">How are the posts and pitches doing?</span><code>/cmo</code><span class="fd">The numbers, why they moved, who to talk to next.</span><span class="fn ">1&times; this month</span></a>
+  <a class="fr" href="#cmd-tax-questions"><span class="fw">A tax question came back</span><code>/tax-questions</code><span class="fd">One open question at a time, answers recorded.</span><span class="fn zero">not yet this month</span></a></div>
+</section>
+
+<section id="built">
   <div class="sh"><img src="glyphs/ankh-light.png" alt="" width="20" height="20"><p class="kicker">Part one</p><h2>Built together</h2></div>
   <p class="intro">The 15 commands that exist only in your system, most used first. The three meters show the median run: wall-clock minutes, tool calls, and tokens SAGE wrote. Under each count is what the Oct 8 Codex measured, so you can see what moved.</p>
   <div class="cards">
-  <article class="card tone-good">
+  <article class="card tone-good" id="cmd-watcher">
     <header>
       <img class="glyph" src="glyphs/horus-light.png" alt="" width="28" height="28">
       <div><code class="cmd">/watcher</code><h3>The Watcher</h3></div>
@@ -47,7 +70,7 @@
     <p class="what">Eyes on both inboxes, every fifteen minutes.</p>
     <p class="does">Checks your mailbox and Sage's from 6 AM to 8 PM, sorts what came in, and tells you what needs you. In a chat it shows today's sort, takes a correction, changes a rule, or pauses and resumes. The scheduled checks run outside chat and are not in these counts.</p>
     <div class="use">
-      <div><b>49</b><span>runs</span></div>
+      <div><b>50</b><span>runs</span></div>
       <div><b>14</b><span>days used</span></div>
       <div><b>Nov 5</b><span>built</span></div>
     </div>
@@ -55,11 +78,11 @@
     <div class="meters">
       <div class="m"><span class="ml">Time</span><span class="mt"><i style="width:8.9%"></i></span><span class="mv">2.5 min</span></div>
       <div class="m"><span class="ml">Tool calls</span><span class="mt"><i style="width:63.6%"></i></span><span class="mv">28</span></div>
-      <div class="m"><span class="ml">Words of work</span><span class="mt"><i style="width:18.2%"></i></span><span class="mv">13k tok</span></div>
+      <div class="m"><span class="ml">Words of work</span><span class="mt"><i style="width:18.4%"></i></span><span class="mv">14k tok</span></div>
     </div>
     <p class="verdict">Arrived Nov 5 and is now your most used build by a distance: 49 chat runs on 14 days, at two and a half minutes a run. It is doing a job no Core command does.</p>
   </article>
-  <article class="card tone-good">
+  <article class="card tone-good" id="cmd-va">
     <header>
       <img class="glyph" src="glyphs/ankh-light.png" alt="" width="28" height="28">
       <div><code class="cmd">/va</code><h3>The Front Desk</h3></div>
@@ -81,7 +104,7 @@
     </div>
     <p class="verdict">Same 13 runs as October, but each run now does more: 44 tool calls and almost seven minutes, up from 29 and five. The wrap grew (the brief, the Blueprint refresh) and the cost followed. Still the best trade in the system.</p>
   </article>
-  <article class="card tone-deep">
+  <article class="card tone-deep" id="cmd-harvest">
     <header>
       <img class="glyph" src="glyphs/scarab-light.png" alt="" width="28" height="28">
       <div><code class="cmd">/harvest</code><h3>The Quote Miner</h3></div>
@@ -103,7 +126,7 @@
     </div>
     <p class="verdict">Up from 8 runs to 11, and now the longest median run in the system at 28 minutes. That is the price of the clip pipeline behind the Live Social Queue.</p>
   </article>
-  <article class="card tone-good">
+  <article class="card tone-good" id="cmd-dream-temple">
     <header>
       <img class="glyph" src="glyphs/crescent-light.png" alt="" width="28" height="28">
       <div><code class="cmd">/dream-temple</code><h3>The Dream Temple</h3></div>
@@ -125,7 +148,7 @@
     </div>
     <p class="verdict">Up from 2 runs to 7, and far lighter: about four minutes and 12 tool calls a dream, down from ten minutes and 29. A ritual that got cheaper as it got regular.</p>
   </article>
-  <article class="card tone-deep">
+  <article class="card tone-deep" id="cmd-four-by-four">
     <header>
       <img class="glyph" src="glyphs/sun-light.png" alt="" width="28" height="28">
       <div><code class="cmd">/four-by-four</code><h3>The Four by Four</h3></div>
@@ -147,7 +170,7 @@
     </div>
     <p class="verdict">Two runs this month, and the heaviest run in the system: 14 minutes and 74k tokens of writing. Built for depth, priced like it.</p>
   </article>
-  <article class="card tone-good">
+  <article class="card tone-good" id="cmd-compass-review">
     <header>
       <img class="glyph" src="glyphs/horus-light.png" alt="" width="28" height="28">
       <div><code class="cmd">/compass-review</code><h3>The Product Oracle</h3></div>
@@ -169,7 +192,7 @@
     </div>
     <p class="verdict">Two runs in early December, at eight minutes and 23 tool calls: heavier than in October, because the research is live.</p>
   </article>
-  <article class="card tone-quiet">
+  <article class="card tone-quiet" id="cmd-blueprint">
     <header>
       <img class="glyph" src="glyphs/ankh-light.png" alt="" width="28" height="28">
       <div><code class="cmd">/blueprint</code><h3>The Blueprint Desk</h3></div>
@@ -191,7 +214,7 @@
     </div>
     <p class="verdict">One direct run, because most of its work happens inside the /va wrap, which calls it. Type it yourself when the question is &quot;which Blueprints are behind&quot;.</p>
   </article>
-  <article class="card tone-quiet">
+  <article class="card tone-quiet" id="cmd-cmo">
     <header>
       <img class="glyph" src="glyphs/arm-light.png" alt="" width="28" height="28">
       <div><code class="cmd">/cmo</code><h3>The Numbers Half</h3></div>
@@ -213,7 +236,7 @@
     </div>
     <p class="verdict">Down from 3 runs to 1. The daily analytics now run inside SAGE Autopost, so the command is rarely typed.</p>
   </article>
-  <article class="card tone-quiet">
+  <article class="card tone-quiet" id="cmd-movies">
     <header>
       <img class="glyph" src="glyphs/braid-light.png" alt="" width="28" height="28">
       <div><code class="cmd">/movies</code><h3>The Family Film Library</h3></div>
@@ -235,7 +258,7 @@
     </div>
     <p class="verdict">One run this month, Nov 17. Quiet, and it costs nothing while it waits.</p>
   </article>
-  <article class="card tone-quiet">
+  <article class="card tone-quiet" id="cmd-recap">
     <header>
       <img class="glyph" src="glyphs/ibis-light.png" alt="" width="28" height="28">
       <div><code class="cmd">/recap</code><h3>The Recap Email</h3></div>
@@ -257,7 +280,7 @@
     </div>
     <p class="verdict">One direct run this month, down from three. Zero chat runs is not zero use.</p>
   </article>
-  <article class="card tone-new is-new">
+  <article class="card tone-new is-new" id="cmd-tax-questions">
     <header>
       <img class="glyph" src="glyphs/water-light.png" alt="" width="28" height="28">
       <div><code class="cmd">/tax-questions</code><h3>The Tax Questions</h3></div>
@@ -275,7 +298,7 @@
     
     <p class="verdict">Built Nov 28, not run from a chat yet. When the tax questions come back, start here rather than in a plain chat.</p>
   </article>
-  <article class="card tone-quiet">
+  <article class="card tone-quiet" id="cmd-graphify">
     <header>
       <img class="glyph" src="glyphs/mark-light.png" alt="" width="28" height="28">
       <div><code class="cmd">/graphify</code><h3>The Map Maker</h3></div>
@@ -293,7 +316,7 @@
     
     <p class="verdict">No runs this month. On request, as intended.</p>
   </article>
-  <article class="card tone-quiet">
+  <article class="card tone-quiet" id="cmd-know-thyself">
     <header>
       <img class="glyph" src="glyphs/sun-light.png" alt="" width="28" height="28">
       <div><code class="cmd">/know-thyself</code><h3>The Deep Read</h3></div>
@@ -311,7 +334,7 @@
     
     <p class="verdict">No runs this month. Zero chat runs is not zero use.</p>
   </article>
-  <article class="card tone-quiet">
+  <article class="card tone-quiet" id="cmd-thread">
     <header>
       <img class="glyph" src="glyphs/water-light.png" alt="" width="28" height="28">
       <div><code class="cmd">/thread</code><h3>The Thread</h3></div>
@@ -329,7 +352,7 @@
     
     <p class="verdict">No runs this month.</p>
   </article>
-  <article class="card tone-quiet">
+  <article class="card tone-quiet" id="cmd-lightning">
     <header>
       <img class="glyph" src="glyphs/mark-light.png" alt="" width="28" height="28">
       <div><code class="cmd">/lightning</code><h3>The Lightning List</h3></div>
@@ -349,18 +372,18 @@
   </article></div>
 </section>
 
-<section>
+<section id="new">
   <div class="sh"><img src="glyphs/scarab-light.png" alt="" width="20" height="20"><p class="kicker">Part two</p><h2>New since Oct 8</h2></div>
   <p class="intro">Every command that arrived after the last Codex, newest first, with where it beats what you would otherwise reach for.</p>
-  <div class="arrivals"><div class="is-new"><span class="date">Nov 28 <em class="badge new">New</em></span><code>/tax-questions</code><p>Built together. Use it instead of a plain chat whenever a tax question comes back. It has 0 chat runs since it was built.</p></div><div class=""><span class="date">Nov 5</span><code>/watcher</code><p>Built together. It does the work /triage and /brief were never built for: your email. 49 runs against 0 for /triage and 0 for /brief in the same 31 days.</p></div><div class=""><span class="date">Nov 5</span><code>/blueprint</code><p>Built together. Reach for it directly when the question is &quot;which Blueprints are behind&quot;. For a single wrap, let /va call it, as it already does on 13 wraps.</p></div><div class=""><span class="date">Nov 1</span><code>/astrocartography</code><p>From ACE Core. Any &quot;where should we go, or live&quot; question against a chart. 0 runs so far.</p></div><div class=""><span class="date">Oct 28</span><code>/four-by-four</code><p>Built together. Made for the Entheos portals and any group run of calls. If a group call went through /process-call (8 runs), this is the better door for it: fours you can teach from, not a minutes list.</p></div></div>
+  <div class="arrivals"><div class="is-new"><span class="date">Nov 28 <em class="badge new">New</em></span><code>/tax-questions</code><p>Built together. Use it instead of a plain chat whenever a tax question comes back. It has 0 chat runs since it was built.</p></div><div class=""><span class="date">Nov 5</span><code>/watcher</code><p>Built together. It does the work /triage and /brief were never built for: your email. 50 runs against 0 for /triage and 0 for /brief in the same 31 days.</p></div><div class=""><span class="date">Nov 5</span><code>/blueprint</code><p>Built together. Reach for it directly when the question is &quot;which Blueprints are behind&quot;. For a single wrap, let /va call it, as it already does on 13 wraps.</p></div><div class=""><span class="date">Nov 1</span><code>/astrocartography</code><p>From ACE Core. Any &quot;where should we go, or live&quot; question against a chart. 0 runs so far.</p></div><div class=""><span class="date">Oct 28</span><code>/four-by-four</code><p>Built together. Made for the Entheos portals and any group run of calls. If a group call went through /process-call (8 runs), this is the better door for it: fours you can teach from, not a minutes list.</p></div></div>
   <div class="insight">
     <img src="glyphs/sun-light.png" alt="" width="22" height="22">
     <div><h4>Better than a Core command?</h4>
-    <p>Not yet as a replacement. None of your builds does a Core command's job better, because none of them does a Core command's job. <code>/watcher</code> is the clearest case for Nikhil as an <b>addition</b>: 49 chat runs in 31 days, plus a check every fifteen minutes, on email, which Core does not cover at all. The Blueprint for Life board makes the same case for seeing your work, and Nikhil has already asked about it.</p></div>
+    <p>Not yet as a replacement. None of your builds does a Core command's job better, because none of them does a Core command's job. <code>/watcher</code> is the clearest case for Nikhil as an <b>addition</b>: 50 chat runs in 31 days, plus a check every fifteen minutes, on email, which Core does not cover at all. The Blueprint for Life board makes the same case for seeing your work, and Nikhil has already asked about it.</p></div>
   </div>
 </section>
 
-<section>
+<section id="map">
   <div class="sh"><img src="glyphs/horus-light.png" alt="" width="20" height="20"><p class="kicker">Part three</p><h2>The efficiency map</h2></div>
   <p class="intro">Every command run in the last 31 days, by how often (across) and how long a median run takes (up). Hover a dot for the full numbers.</p>
   <div class="legend"><span class="lg built"><i></i>Built together</span><span class="lg core"><i></i>ACE Core</span></div>
@@ -374,10 +397,10 @@
   <line x1="56" x2="856" y1="388" y2="388" class="base"/>
   <text x="456" y="430" class="axt" text-anchor="middle">runs in 31 days (log scale)</text>
   <text transform="translate(16 206) rotate(-90)" class="axt" text-anchor="middle">median minutes per run</text>
-  <g class="pt core"><circle cx="822.8246242841003" cy="375.8666666666667" r="14" class="hit"/><circle cx="822.8246242841003" cy="375.8666666666667" r="5" class="dot"/><title>/close
-312 runs · 1 min median · 9 tool calls · 4.8k tokens</title><text x="832.8246242841003" y="379.8666666666667" text-anchor="start" class="pl core">/close</text></g><g class="pt core"><circle cx="474.66147300397466" cy="373.44" r="14" class="hit"/><circle cx="474.66147300397466" cy="373.44" r="5" class="dot"/><title>/start
-23 runs · 1.2 min median · 16 tool calls · 6.0k tokens</title><text x="484.66147300397466" y="377.44" text-anchor="start" class="pl core">/start</text></g><g class="pt core"><circle cx="449.1511510771022" cy="374.65333333333336" r="14" class="hit"/><circle cx="449.1511510771022" cy="374.65333333333336" r="5" class="dot"/><title>/memory-consolidate
-19 runs · 1.1 min median · 5 tool calls · 6.1k tokens</title></g><g class="pt core"><circle cx="408.375591492281" cy="354.0266666666667" r="14" class="hit"/><circle cx="408.375591492281" cy="354.0266666666667" r="5" class="dot"/><title>/memory-health
+  <g class="pt core"><circle cx="821.5345342454101" cy="375.8666666666667" r="14" class="hit"/><circle cx="821.5345342454101" cy="375.8666666666667" r="5" class="dot"/><title>/close
+309 runs · 1 min median · 9 tool calls · 4.7k tokens</title><text x="831.5345342454101" y="379.8666666666667" text-anchor="start" class="pl core">/close</text></g><g class="pt core"><circle cx="468.7261278513721" cy="372.2266666666667" r="14" class="hit"/><circle cx="468.7261278513721" cy="372.2266666666667" r="5" class="dot"/><title>/start
+22 runs · 1.3 min median · 16 tool calls · 6.2k tokens</title><text x="478.7261278513721" y="376.2266666666667" text-anchor="start" class="pl core">/start</text></g><g class="pt core"><circle cx="449.1511510771022" cy="374.65333333333336" r="14" class="hit"/><circle cx="449.1511510771022" cy="374.65333333333336" r="5" class="dot"/><title>/memory-consolidate
+19 runs · 1.1 min median · 5 tool calls · 6.1k tokens</title><text x="459.1511510771022" y="390.65333333333336" text-anchor="start" class="pl core">/memory-consolidate</text></g><g class="pt core"><circle cx="408.375591492281" cy="354.0266666666667" r="14" class="hit"/><circle cx="408.375591492281" cy="354.0266666666667" r="5" class="dot"/><title>/memory-health
 14 runs · 2.8 min median · 17 tool calls · 16k tokens</title><text x="418.375591492281" y="358.0266666666667" text-anchor="start" class="pl core">/memory-health</text></g><g class="pt core"><circle cx="376.17484258746845" cy="361.3066666666667" r="14" class="hit"/><circle cx="376.17484258746845" cy="361.3066666666667" r="5" class="dot"/><title>/eod
 11 runs · 2.2 min median · 21 tool calls · 11k tokens</title><text x="386.17484258746845" y="377.3066666666667" text-anchor="start" class="pl core">/eod</text></g><g class="pt core"><circle cx="333.65385579171095" cy="350.3866666666667" r="14" class="hit"/><circle cx="333.65385579171095" cy="350.3866666666667" r="5" class="dot"/><title>/process-call
 8 runs · 3.1 min median · 21 tool calls · 13k tokens</title></g><g class="pt core"><circle cx="295.2416018007375" cy="381.93333333333334" r="14" class="hit"/><circle cx="295.2416018007375" cy="381.93333333333334" r="5" class="dot"/><title>/artifact
@@ -390,8 +413,8 @@
 1 run · 1.3 min median · 7 tool calls · 5.6k tokens</title></g><g class="pt core"><circle cx="56" cy="315.2" r="14" class="hit"/><circle cx="56" cy="315.2" r="5" class="dot"/><title>/ghostwrite
 1 run · 6 min median · 26 tool calls · 41k tokens</title></g><g class="pt core"><circle cx="56" cy="345.5333333333333" r="14" class="hit"/><circle cx="56" cy="345.5333333333333" r="5" class="dot"/><title>/monthly-reflection
 1 run · 3.5 min median · 20 tool calls · 8.1k tokens</title></g><g class="pt core"><circle cx="56" cy="384.36" r="14" class="hit"/><circle cx="56" cy="384.36" r="5" class="dot"/><title>/project
-1 run · 0.3 min median · 1 tool calls · 1.1k tokens</title></g><g class="pt built"><circle cx="575.6486124567547" cy="357.66666666666663" r="14" class="hit"/><circle cx="575.6486124567547" cy="357.66666666666663" r="6" class="dot"/><title>/watcher
-49 runs · 2.5 min median · 28 tool calls · 13k tokens</title><text x="585.6486124567547" y="361.66666666666663" text-anchor="start" class="pl built">/watcher</text></g><g class="pt built"><circle cx="398.4804519555555" cy="306.70666666666665" r="14" class="hit"/><circle cx="398.4804519555555" cy="306.70666666666665" r="6" class="dot"/><title>/va
+1 run · 0.3 min median · 1 tool calls · 1.1k tokens</title></g><g class="pt built"><circle cx="578.3461442082889" cy="357.66666666666663" r="14" class="hit"/><circle cx="578.3461442082889" cy="357.66666666666663" r="6" class="dot"/><title>/watcher
+50 runs · 2.5 min median · 28 tool calls · 14k tokens</title><text x="588.3461442082889" y="361.66666666666663" text-anchor="start" class="pl built">/watcher</text></g><g class="pt built"><circle cx="398.4804519555555" cy="306.70666666666665" r="14" class="hit"/><circle cx="398.4804519555555" cy="306.70666666666665" r="6" class="dot"/><title>/va
 13 runs · 6.7 min median · 44 tool calls · 36k tokens</title><text x="408.4804519555555" y="310.70666666666665" text-anchor="start" class="pl built">/va</text></g><g class="pt built"><circle cx="376.17484258746845" cy="48.266666666666666" r="14" class="hit"/><circle cx="376.17484258746845" cy="48.266666666666666" r="6" class="dot"/><title>/harvest
 11 runs · 28 min median · 30 tool calls · 31k tokens</title><text x="386.17484258746845" y="52.266666666666666" text-anchor="start" class="pl built">/harvest</text></g><g class="pt built"><circle cx="315.82430622837734" cy="340.68" r="14" class="hit"/><circle cx="315.82430622837734" cy="340.68" r="6" class="dot"/><title>/dream-temple
 7 runs · 3.9 min median · 12 tool calls · 24k tokens</title><text x="325.82430622837734" y="332.68" text-anchor="start" class="pl built">/dream-temple</text></g><g class="pt built"><circle cx="148.55128526390365" cy="293.36" r="14" class="hit"/><circle cx="148.55128526390365" cy="293.36" r="6" class="dot"/><title>/compass-review
@@ -405,87 +428,93 @@
   <div class="insight">
     <img src="glyphs/sun-light.png" alt="" width="22" height="22">
     <div><h4>The one number worth knowing</h4>
-    <p><code>/close</code> is still <b>63% of every command run</b> (312 runs across 363 chats), but now only <b>37% of the tokens</b>, down from 64% in October. A median close takes 1 minute, 9 tool calls and 4.8k tokens, against 3.4 minutes, 15 and 14k on Oct 8. The most frequent habit in the system got about three times cheaper.</p></div>
+    <p><code>/close</code> is still <b>63% of every command run</b> (309 runs across 359 chats), but now only <b>36% of the tokens</b>, down from 64% in October. A median close takes 1 minute, 9 tool calls and 4.7k tokens, against 3.4 minutes, 15 and 14k on Oct 8. The most frequent habit in the system got about three times cheaper.</p></div>
   </div>
 </section>
 
-<section>
+<section id="rhythm">
   <div class="sh"><img src="glyphs/arm-light.png" alt="" width="20" height="20"><p class="kicker">Part four</p><h2>The daily rhythm: ACE Core</h2></div>
   <p class="intro">The commands that shipped with ACE, ranked by use. Oct 8 is the count from the last Codex (28 days). Bar length uses a square-root scale so the small ones stay visible next to /close.</p>
   <div class="tablewrap"><table>
     <thead><tr><th>Command</th><th>What it does</th><th>Runs</th><th class="num">Oct 8</th><th class="num">Days</th><th class="num">Min</th><th class="num">Tools</th><th class="num">Tokens</th></tr></thead>
     <tbody>
-  <tr><td><code>/close</code></td><td class="desc">Logs what shipped and updates the handoff</td>
-  <td class="barcell"><span class="rbar" style="width:100.0%"></span><span class="rn">312</span></td>
-  <td class="num then">278</td><td class="num">31</td><td class="num">1</td><td class="num">9</td><td class="num">4.8k</td></tr>
-  <tr><td><code>/start</code></td><td class="desc">Morning protocol across all three Triad legs</td>
-  <td class="barcell"><span class="rbar" style="width:27.2%"></span><span class="rn">23</span></td>
-  <td class="num then">23</td><td class="num">22</td><td class="num">1.2</td><td class="num">16</td><td class="num">6.0k</td></tr>
-  <tr><td><code>/memory-consolidate</code></td><td class="desc">Curates the memory layer (proposal-first)</td>
-  <td class="barcell"><span class="rbar" style="width:24.7%"></span><span class="rn">19</span></td>
+  <tr id="cmd-close"><td><code>/close</code></td><td class="desc">Logs what shipped and updates the handoff</td>
+  <td class="barcell"><span class="rbar" style="width:100.0%"></span><span class="rn">309</span></td>
+  <td class="num then">278</td><td class="num">31</td><td class="num">1</td><td class="num">9</td><td class="num">4.7k</td></tr>
+  <tr id="cmd-start"><td><code>/start</code></td><td class="desc">Morning protocol across all three Triad legs</td>
+  <td class="barcell"><span class="rbar" style="width:26.7%"></span><span class="rn">22</span></td>
+  <td class="num then">23</td><td class="num">21</td><td class="num">1.3</td><td class="num">16</td><td class="num">6.2k</td></tr>
+  <tr id="cmd-memory-consolidate"><td><code>/memory-consolidate</code></td><td class="desc">Curates the memory layer (proposal-first)</td>
+  <td class="barcell"><span class="rbar" style="width:24.8%"></span><span class="rn">19</span></td>
   <td class="num then">37</td><td class="num">17</td><td class="num">1.1</td><td class="num">5</td><td class="num">6.1k</td></tr>
-  <tr><td><code>/memory-health</code></td><td class="desc">Audits the memory corpus</td>
-  <td class="barcell"><span class="rbar" style="width:21.2%"></span><span class="rn">14</span></td>
+  <tr id="cmd-memory-health"><td><code>/memory-health</code></td><td class="desc">Audits the memory corpus</td>
+  <td class="barcell"><span class="rbar" style="width:21.3%"></span><span class="rn">14</span></td>
   <td class="num then">2</td><td class="num">12</td><td class="num">2.8</td><td class="num">17</td><td class="num">16k</td></tr>
-  <tr><td><code>/eod</code></td><td class="desc">End-of-day closure and truth capture</td>
-  <td class="barcell"><span class="rbar" style="width:18.8%"></span><span class="rn">11</span></td>
+  <tr id="cmd-eod"><td><code>/eod</code></td><td class="desc">End-of-day closure and truth capture</td>
+  <td class="barcell"><span class="rbar" style="width:18.9%"></span><span class="rn">11</span></td>
   <td class="num then">14</td><td class="num">10</td><td class="num">2.2</td><td class="num">21</td><td class="num">11k</td></tr>
-  <tr><td><code>/process-call</code></td><td class="desc">Decisions and actions out of a call</td>
-  <td class="barcell"><span class="rbar" style="width:16.0%"></span><span class="rn">8</span></td>
+  <tr id="cmd-process-call"><td><code>/process-call</code></td><td class="desc">Decisions and actions out of a call</td>
+  <td class="barcell"><span class="rbar" style="width:16.1%"></span><span class="rn">8</span></td>
   <td class="num then">7</td><td class="num">7</td><td class="num">3.1</td><td class="num">21</td><td class="num">13k</td></tr>
-  <tr><td><code>/artifact</code></td><td class="desc">Catalogs a creative artifact</td>
+  <tr id="cmd-artifact"><td><code>/artifact</code></td><td class="desc">Catalogs a creative artifact</td>
   <td class="barcell"><span class="rbar" style="width:13.9%"></span><span class="rn">6</span></td>
   <td class="num then">2</td><td class="num">6</td><td class="num">0.5</td><td class="num">4</td><td class="num">1.8k</td></tr>
-  <tr><td><code>/weekly-review</code></td><td class="desc">Weekly calibration through the three gates</td>
-  <td class="barcell"><span class="rbar" style="width:11.3%"></span><span class="rn">4</span></td>
+  <tr id="cmd-weekly-review"><td><code>/weekly-review</code></td><td class="desc">Weekly calibration through the three gates</td>
+  <td class="barcell"><span class="rbar" style="width:11.4%"></span><span class="rn">4</span></td>
   <td class="num then">5</td><td class="num">4</td><td class="num">2.9</td><td class="num">26</td><td class="num">16k</td></tr>
-  <tr><td><code>/optimize</code></td><td class="desc">Vault optimization pass</td>
+  <tr id="cmd-optimize"><td><code>/optimize</code></td><td class="desc">Vault optimization pass</td>
   <td class="barcell"><span class="rbar" style="width:8.0%"></span><span class="rn">2</span></td>
   <td class="num then">1</td><td class="num">2</td><td class="num">2.1</td><td class="num">9</td><td class="num">4.7k</td></tr>
-  <tr><td><code>/sync-core</code></td><td class="desc">Pulls ACE Core updates</td>
+  <tr id="cmd-sync-core"><td><code>/sync-core</code></td><td class="desc">Pulls ACE Core updates</td>
   <td class="barcell"><span class="rbar" style="width:8.0%"></span><span class="rn">2</span></td>
   <td class="num then">9</td><td class="num">2</td><td class="num">1.1</td><td class="num">4</td><td class="num">3.4k</td></tr>
-  <tr><td><code>/capture</code></td><td class="desc">Zero-friction inbox drop</td>
+  <tr id="cmd-capture"><td><code>/capture</code></td><td class="desc">Zero-friction inbox drop</td>
   <td class="barcell"><span class="rbar" style="width:5.7%"></span><span class="rn">1</span></td>
   <td class="num then">1</td><td class="num">1</td><td class="num">0.3</td><td class="num">2</td><td class="num">1.3k</td></tr>
-  <tr><td><code>/decide</code></td><td class="desc">Logs a decision</td>
+  <tr id="cmd-decide"><td><code>/decide</code></td><td class="desc">Logs a decision</td>
   <td class="barcell"><span class="rbar" style="width:5.7%"></span><span class="rn">1</span></td>
   <td class="num then">0</td><td class="num">1</td><td class="num">0.3</td><td class="num">2</td><td class="num">1.3k</td></tr>
-  <tr><td><code>/followup</code></td><td class="desc">Tracks commitments with people</td>
+  <tr id="cmd-followup"><td><code>/followup</code></td><td class="desc">Tracks commitments with people</td>
   <td class="barcell"><span class="rbar" style="width:5.7%"></span><span class="rn">1</span></td>
   <td class="num then">0</td><td class="num">1</td><td class="num">1.3</td><td class="num">7</td><td class="num">5.6k</td></tr>
-  <tr><td><code>/ghostwrite</code></td><td class="desc">Voice-faithful content pipeline</td>
+  <tr id="cmd-ghostwrite"><td><code>/ghostwrite</code></td><td class="desc">Voice-faithful content pipeline</td>
   <td class="barcell"><span class="rbar" style="width:5.7%"></span><span class="rn">1</span></td>
   <td class="num then">0</td><td class="num">1</td><td class="num">6</td><td class="num">26</td><td class="num">41k</td></tr>
-  <tr><td><code>/monthly-reflection</code></td><td class="desc">Monthly review with Wheel of Life</td>
+  <tr id="cmd-monthly-reflection"><td><code>/monthly-reflection</code></td><td class="desc">Monthly review with Wheel of Life</td>
   <td class="barcell"><span class="rbar" style="width:5.7%"></span><span class="rn">1</span></td>
   <td class="num then">1</td><td class="num">1</td><td class="num">3.5</td><td class="num">20</td><td class="num">8.1k</td></tr>
-  <tr><td><code>/project</code></td><td class="desc">Gives a project its own folder</td>
+  <tr id="cmd-project"><td><code>/project</code></td><td class="desc">Gives a project its own folder</td>
   <td class="barcell"><span class="rbar" style="width:5.7%"></span><span class="rn">1</span></td>
   <td class="num then">0</td><td class="num">1</td><td class="num">0.3</td><td class="num">1</td><td class="num">1.1k</td></tr></tbody>
   </table></div>
-  <p class="zero"><b>Never run from a chat in 31 days:</b> <code>/astrocartography</code> <code>/audit-energy</code> <code>/blind-spots</code> <code>/brief</code> <code>/coach</code> <code>/codex</code> <code>/commit</code> <code>/council</code> <code>/edge</code> <code>/memory-migrate</code> <code>/memory-recall</code> <code>/memory-sync</code> <code>/nurture</code> <code>/oracle</code> <code>/prep</code> <code>/pulse</code> <code>/regulate</code> <code>/render-intelligence</code> <code>/security</code> <code>/skill-creator</code> <code>/state</code> <code>/triage</code> <code>/weekly-review-prep</code></p>
+  <p class="zero"><b>Never run from a chat in 31 days:</b> <code id="cmd-astrocartography">/astrocartography</code> <code id="cmd-audit-energy">/audit-energy</code> <code id="cmd-blind-spots">/blind-spots</code> <code id="cmd-brief">/brief</code> <code id="cmd-coach">/coach</code> <code id="cmd-codex">/codex</code> <code id="cmd-commit">/commit</code> <code id="cmd-council">/council</code> <code id="cmd-edge">/edge</code> <code id="cmd-memory-migrate">/memory-migrate</code> <code id="cmd-memory-recall">/memory-recall</code> <code id="cmd-memory-sync">/memory-sync</code> <code id="cmd-nurture">/nurture</code> <code id="cmd-oracle">/oracle</code> <code id="cmd-prep">/prep</code> <code id="cmd-pulse">/pulse</code> <code id="cmd-regulate">/regulate</code> <code id="cmd-render-intelligence">/render-intelligence</code> <code id="cmd-security">/security</code> <code id="cmd-skill-creator">/skill-creator</code> <code id="cmd-state">/state</code> <code id="cmd-triage">/triage</code> <code id="cmd-weekly-review-prep">/weekly-review-prep</code></p>
   <p class="zero"><b>Superpowers</b> (the 15 engineering skills, installed globally): 0 runs in 31 days.</p>
 </section>
 
-<section>
+<section id="underused">
   <div class="sh"><img src="glyphs/crescent-light.png" alt="" width="20" height="20"><p class="kicker">Part five</p><h2>Underused, worth a look</h2></div>
   <p class="intro">Based on 31 days of runs, measured against the calibration you set. These are observations, not assignments.</p>
-  <div class="under"><div class="uc"><code>/lightning</code><h4>The list that unlocks Cohort 2</h4><span class="us">0 runs in 31 days</span><p>Cohort 2 and the 2027 retreats stay context until the lightning list exists. The cheapest command in the system has not fired once this month, while people are asking to work with you next year.</p></div><div class="uc"><code>/regulate · /state · /coach</code><h4>The other half of the system</h4><span class="us">0 of 495 runs</span><p>Zero coaching runs this month, down from 3 in October. ACE is running as a very good back office, and you are the professional here. Just noting it, since Tripwire 1 says regulation comes before insight.</p></div><div class="uc"><code>/oracle · /nurture</code><h4>Ask the system; tend one person</h4><span class="us">0 runs since Sep 25</span><p>One answers &quot;when did we decide X&quot; with citations across the whole system; the other reads a whole message history and names the one next step with a person. Both read-only. Still never typed.</p></div><div class="uc"><code>/followup</code><h4>The 48-hour robe</h4><span class="us">1 run in 31 days</span><p>follow-ups.md is kept current by /va, the board and by hand, so nothing is falling through. The command is there for the day it starts to.</p></div></div>
+  <div class="under"><div class="uc"><code>/lightning</code><h4>The list that unlocks Cohort 2</h4><span class="us">0 runs in 31 days</span><p>Cohort 2 and the 2027 retreats stay context until the lightning list exists. The cheapest command in the system has not fired once this month, while people are asking to work with you next year.</p></div><div class="uc"><code>/regulate · /state · /coach</code><h4>The other half of the system</h4><span class="us">0 of 492 runs</span><p>Zero coaching runs this month, down from 3 in October. ACE is running as a very good back office, and you are the professional here. Just noting it, since Tripwire 1 says regulation comes before insight.</p></div><div class="uc"><code>/oracle · /nurture</code><h4>Ask the system; tend one person</h4><span class="us">0 runs since Sep 25</span><p>One answers &quot;when did we decide X&quot; with citations across the whole system; the other reads a whole message history and names the one next step with a person. Both read-only. Still never typed.</p></div><div class="uc"><code>/followup</code><h4>The 48-hour robe</h4><span class="us">1 run in 31 days</span><p>follow-ups.md is kept current by /va, the board and by hand, so nothing is falling through. The command is there for the day it starts to.</p></div></div>
 </section>
 
-<section>
+<section id="when">
   <div class="sh"><img src="glyphs/ibis-light.png" alt="" width="20" height="20"><p class="kicker">Part six</p><h2>When the commands fire</h2></div>
   <div class="when">
-    <div class="panel"><h4>By hour, Costa Rica time</h4><div class="hours"><div class="hc" style="--a:0.06" title="12 AM: 0 runs"><span>12 AM</span></div><div class="hc" style="--a:0.06" title="1 AM: 0 runs"><span></span></div><div class="hc" style="--a:0.06" title="2 AM: 0 runs"><span></span></div><div class="hc" style="--a:0.06" title="3 AM: 0 runs"><span>3 AM</span></div><div class="hc" style="--a:0.06" title="4 AM: 0 runs"><span></span></div><div class="hc" style="--a:0.27" title="5 AM: 14 runs"><span></span></div><div class="hc" style="--a:0.30" title="6 AM: 16 runs"><span>6 AM</span></div><div class="hc" style="--a:0.40" title="7 AM: 23 runs"><span></span></div><div class="hc" style="--a:0.21" title="8 AM: 10 runs"><span></span></div><div class="hc" style="--a:0.69" title="9 AM: 42 runs"><span>9 AM</span></div><div class="hc" style="--a:0.54" title="10 AM: 32 runs"><span></span></div><div class="hc" style="--a:0.45" title="11 AM: 26 runs"><span></span></div><div class="hc" style="--a:0.67" title="12 PM: 41 runs"><span>12 PM</span></div><div class="hc" style="--a:0.79" title="1 PM: 49 runs"><span></span></div><div class="hc" style="--a:0.45" title="2 PM: 26 runs"><span></span></div><div class="hc" style="--a:0.64" title="3 PM: 39 runs"><span>3 PM</span></div><div class="hc" style="--a:0.87" title="4 PM: 54 runs"><span></span></div><div class="hc" style="--a:1.00" title="5 PM: 63 runs"><span></span></div><div class="hc" style="--a:0.48" title="6 PM: 28 runs"><span>6 PM</span></div><div class="hc" style="--a:0.24" title="7 PM: 12 runs"><span></span></div><div class="hc" style="--a:0.27" title="8 PM: 14 runs"><span></span></div><div class="hc" style="--a:0.15" title="9 PM: 6 runs"><span>9 PM</span></div><div class="hc" style="--a:0.06" title="10 PM: 0 runs"><span></span></div><div class="hc" style="--a:0.06" title="11 PM: 0 runs"><span></span></div></div><p class="note">Busiest hour: 5 PM, 63 runs. Darker means more runs.</p></div>
-    <div class="panel"><h4>By weekday</h4><div class="wds"><div class="wb" title="Sun: 53 runs"><span class="wv">53</span><i style="height:51%"></i><span class="wl">Sun</span></div><div class="wb" title="Mon: 88 runs"><span class="wv">88</span><i style="height:85%"></i><span class="wl">Mon</span></div><div class="wb" title="Tue: 104 runs"><span class="wv">104</span><i style="height:100%"></i><span class="wl">Tue</span></div><div class="wb" title="Wed: 78 runs"><span class="wv">78</span><i style="height:75%"></i><span class="wl">Wed</span></div><div class="wb" title="Thu: 79 runs"><span class="wv">79</span><i style="height:76%"></i><span class="wl">Thu</span></div><div class="wb" title="Fri: 59 runs"><span class="wv">59</span><i style="height:57%"></i><span class="wl">Fri</span></div><div class="wb" title="Sat: 34 runs"><span class="wv">34</span><i style="height:33%"></i><span class="wl">Sat</span></div></div></div>
-    <div class="panel"><h4>By week</h4><div class="wks"><div class="wk" title="Nov 16 to Nov 22: 104 runs"><span class="wkl">Nov 16 to Nov 22</span><span class="wkt"><i style="width:86%"></i></span><span class="wkv">104</span></div><div class="wk" title="Nov 23 to Nov 29: 109 runs"><span class="wkl">Nov 23 to Nov 29</span><span class="wkt"><i style="width:90%"></i></span><span class="wkv">109</span></div><div class="wk" title="Nov 30 to Dec 6: 121 runs"><span class="wkl">Nov 30 to Dec 6</span><span class="wkt"><i style="width:100%"></i></span><span class="wkv">121</span></div><div class="wk" title="Dec 7 to Dec 13: 117 runs"><span class="wkl">Dec 7 to Dec 13</span><span class="wkt"><i style="width:97%"></i></span><span class="wkv">117</span></div><div class="wk" title="Dec 14 to Dec 16 (so far): 44 runs"><span class="wkl">Dec 14 to Dec 16 (so far)</span><span class="wkt"><i style="width:36%"></i></span><span class="wkv">44</span></div></div><p class="note">A steady 113 runs a full week, against 116 on Oct 8.</p></div>
+    <div class="panel"><h4>By hour, Costa Rica time</h4><div class="hours"><div class="hc" style="--a:0.06" title="12 AM: 0 runs"><span>12 AM</span></div><div class="hc" style="--a:0.06" title="1 AM: 0 runs"><span></span></div><div class="hc" style="--a:0.06" title="2 AM: 0 runs"><span></span></div><div class="hc" style="--a:0.06" title="3 AM: 0 runs"><span>3 AM</span></div><div class="hc" style="--a:0.06" title="4 AM: 0 runs"><span></span></div><div class="hc" style="--a:0.27" title="5 AM: 14 runs"><span></span></div><div class="hc" style="--a:0.30" title="6 AM: 16 runs"><span>6 AM</span></div><div class="hc" style="--a:0.40" title="7 AM: 23 runs"><span></span></div><div class="hc" style="--a:0.21" title="8 AM: 10 runs"><span></span></div><div class="hc" style="--a:0.69" title="9 AM: 42 runs"><span>9 AM</span></div><div class="hc" style="--a:0.54" title="10 AM: 32 runs"><span></span></div><div class="hc" style="--a:0.45" title="11 AM: 26 runs"><span></span></div><div class="hc" style="--a:0.67" title="12 PM: 41 runs"><span>12 PM</span></div><div class="hc" style="--a:0.78" title="1 PM: 48 runs"><span></span></div><div class="hc" style="--a:0.37" title="2 PM: 21 runs"><span></span></div><div class="hc" style="--a:0.69" title="3 PM: 42 runs"><span>3 PM</span></div><div class="hc" style="--a:0.87" title="4 PM: 54 runs"><span></span></div><div class="hc" style="--a:1.00" title="5 PM: 63 runs"><span></span></div><div class="hc" style="--a:0.48" title="6 PM: 28 runs"><span>6 PM</span></div><div class="hc" style="--a:0.24" title="7 PM: 12 runs"><span></span></div><div class="hc" style="--a:0.27" title="8 PM: 14 runs"><span></span></div><div class="hc" style="--a:0.15" title="9 PM: 6 runs"><span>9 PM</span></div><div class="hc" style="--a:0.06" title="10 PM: 0 runs"><span></span></div><div class="hc" style="--a:0.06" title="11 PM: 0 runs"><span></span></div></div><p class="note">Busiest hour: 5 PM, 63 runs. Darker means more runs.</p></div>
+    <div class="panel"><h4>By weekday</h4><div class="wds"><div class="wb" title="Sun: 53 runs"><span class="wv">53</span><i style="height:51%"></i><span class="wl">Sun</span></div><div class="wb" title="Mon: 82 runs"><span class="wv">82</span><i style="height:79%"></i><span class="wl">Mon</span></div><div class="wb" title="Tue: 104 runs"><span class="wv">104</span><i style="height:100%"></i><span class="wl">Tue</span></div><div class="wb" title="Wed: 81 runs"><span class="wv">81</span><i style="height:78%"></i><span class="wl">Wed</span></div><div class="wb" title="Thu: 79 runs"><span class="wv">79</span><i style="height:76%"></i><span class="wl">Thu</span></div><div class="wb" title="Fri: 59 runs"><span class="wv">59</span><i style="height:57%"></i><span class="wl">Fri</span></div><div class="wb" title="Sat: 34 runs"><span class="wv">34</span><i style="height:33%"></i><span class="wl">Sat</span></div></div></div>
+    <div class="panel"><h4>By week</h4><div class="wks"><div class="wk" title="Nov 16 to Nov 22: 98 runs"><span class="wkl">Nov 16 to Nov 22</span><span class="wkt"><i style="width:81%"></i></span><span class="wkv">98</span></div><div class="wk" title="Nov 23 to Nov 29: 109 runs"><span class="wkl">Nov 23 to Nov 29</span><span class="wkt"><i style="width:90%"></i></span><span class="wkv">109</span></div><div class="wk" title="Nov 30 to Dec 6: 121 runs"><span class="wkl">Nov 30 to Dec 6</span><span class="wkt"><i style="width:100%"></i></span><span class="wkv">121</span></div><div class="wk" title="Dec 7 to Dec 13: 117 runs"><span class="wkl">Dec 7 to Dec 13</span><span class="wkt"><i style="width:97%"></i></span><span class="wkv">117</span></div><div class="wk" title="Dec 14 to Dec 16 (so far): 47 runs"><span class="wkl">Dec 14 to Dec 16 (so far)</span><span class="wkt"><i style="width:39%"></i></span><span class="wkv">47</span></div></div><p class="note">A steady 111 runs a full week, against 116 on Oct 8.</p></div>
+  </div>
+  <div class="ratio">
+    <div class="rt"><h4>The ratio you asked me to watch</h4>
+    <p>Your word in September: watch the ratio, not the instance. This is the share of each full week's runs that landed after 5 PM or on a weekend. Over 4 full weeks: <b>27%</b> evenings, <b>20%</b> weekends, <b>41%</b> either. Holding steady, around 41% a week. No drift to name.</p>
+    <p class="note">Working outside the window is your choice and never a violation, and being logged on is not time taken from family. One late night is never the signal; a rising line is.</p></div>
+    <div class="wks"><div class="rw" title="Nov 16 to Nov 22: 22 evening, 24 weekend, of 98 runs"><span class="wkl">Nov 16 to Nov 22</span><span class="wkt"><i style="width:42%"></i></span><span class="wkv">42%</span></div><div class="rw" title="Nov 23 to Nov 29: 29 evening, 22 weekend, of 109 runs"><span class="wkl">Nov 23 to Nov 29</span><span class="wkt"><i style="width:39%"></i></span><span class="wkv">39%</span></div><div class="rw" title="Nov 30 to Dec 6: 31 evening, 12 weekend, of 121 runs"><span class="wkl">Nov 30 to Dec 6</span><span class="wkt"><i style="width:36%"></i></span><span class="wkv">36%</span></div><div class="rw" title="Dec 7 to Dec 13: 39 evening, 29 weekend, of 117 runs"><span class="wkl">Dec 7 to Dec 13</span><span class="wkt"><i style="width:48%"></i></span><span class="wkv">48%</span></div></div>
   </div>
 </section>
 
 <section class="method">
   <h4>How this was measured</h4>
-  <p>Source: all 363 SAGE chat transcripts on this machine, November 16, 2026 to December 16, 2026. The app keeps about 30 days of chats, so each pass measures a rolling month; the Oct 8 figures (Sep 11 to Oct 8, 276 chats, 465 runs) are kept beside them for comparison. A run is a typed slash command or SAGE invoking the skill itself; both are counted. A run lasts until your next message. Minutes, tool calls and tokens are medians per run, so one long session cannot skew a command. Work a command does inside another (the /va pass inside /start, the Blueprint refresh inside /va) counts under the outer command. Scheduled tasks (The Watcher's checks, Autopost) run outside chat and are not counted. Zero chat runs is not the same as zero use. Built dates are when each command first entered the vault. Counts only, no client names, per the front-desk privacy rule.</p>
+  <p>Source: all 359 SAGE chat transcripts on this machine, November 16, 2026 to December 16, 2026. The app keeps about 30 days of chats, so each pass measures a rolling month; the Oct 8 figures (Sep 11 to Oct 8, 276 chats, 465 runs) are kept beside them for comparison. A run is a typed slash command or SAGE invoking the skill itself; both are counted. A run lasts until your next message. Minutes, tool calls and tokens are medians per run, so one long session cannot skew a command. Work a command does inside another (the /va pass inside /start, the Blueprint refresh inside /va) counts under the outer command. Scheduled tasks (The Watcher's checks, Autopost) run outside chat and are not counted. Zero chat runs is not the same as zero use. Built dates are when each command first entered the vault. Counts only, no client names, per the front-desk privacy rule.</p>
 </section>
 </main>
 <footer><img src="glyphs/mark-light.png" alt="" width="26" height="27"><span>Prepared by SAGE for Christopher Hager · Last updated December 16, 2026</span></footer>
